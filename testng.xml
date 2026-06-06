@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="RCB Suite">
+
+    <test name="RCB Tests">
+
+        <classes>
+
+            <class name="tests.HomeTest"/>
+            <class name="tests.NewsTest"/>
+            <class name="tests.RcbTvTest"/>
+            <class name="tests.TeamTest"/>
+            <class name="tests.FixturesTest"/>
+            <class name="tests.BarCafeTest"/>
+            <class name="tests.TicketsTest"/>
+            <class name="tests.ShopTest"/>
+            <class name="tests.RefreshTest"/>
+            <class name="tests.EndToEndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
